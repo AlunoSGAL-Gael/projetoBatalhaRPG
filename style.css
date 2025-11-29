@@ -1,0 +1,115 @@
+body {
+  background: linear-gradient(to bottom,
+      #815016 0%,
+      #3B3A36 37%,
+      rgb(0, 0, 0) 100%) !important;
+}
+
+#Logo {
+  width: 25%;
+
+}
+
+#cardpersonagem {
+  background: linear-gradient(to bottom,
+      #7C4E18 0%,
+      #552E00 20%,
+      #3D2C18 47%,
+      #343330 89%);
+  color: #fff;
+  border: 2px solid #000;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+
+  .card-body {
+    .card-title {
+      font-size: 1.5rem;
+      -webkit-text-stroke-color: #000;
+      -webkit-text-stroke-width: 0.75px;
+    }
+
+    select {
+      font-weight: bold;
+      color: #fff;
+      background-color: #5B5B5B;
+      -webkit-text-stroke-color: #000;
+      -webkit-text-stroke-width: 0.75px;
+      font-size: 18px;
+    }
+
+    p {
+      -webkit-text-stroke-color: #000;
+      -webkit-text-stroke-width: 0.5px;
+    }
+
+    img {
+      border: 2px solid #000 !important;
+    }
+  }
+}
+
+#cardinimigo {
+  background: linear-gradient(to bottom,
+      #57005C 0%,
+      #610179 48%,
+      #270031 95%);
+  color: #fff;
+  border: 2px solid #000;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+
+  .card-body {
+    .card-title {
+      font-size: 1.5rem;
+      -webkit-text-stroke-color: #000;
+      -webkit-text-stroke-width: 0.75px;
+    }
+
+    select {
+      font-weight: bold;
+      color: #fff;
+      background-color: #5B5B5B;
+      -webkit-text-stroke-color: #000;
+      -webkit-text-stroke-width: 0.75px;
+      font-size: 18px;
+    }
+
+    p {
+      -webkit-text-stroke-color: #000;
+      -webkit-text-stroke-width: 0.5px;
+    }
+
+    img {
+      border: 2px solid #000 !important;
+    }
+  }
+}
+
+#evolutioncard {
+  /* Rectangle 5 */
+
+
+  background: linear-gradient(180deg, #7E4F18 0%, #373632 0.01%, #000000 100%);
+  border-radius: 10px;
+
+  .btn-primary {
+    background-color: #ff0000 !important;
+    border-color: #ff0000 !important;
+  }
+
+  .btn-success {
+    background-color: #029702 !important;
+    border-color: #029702 !important;
+  }
+
+
+}
+
+.btn-danger {
+  width: 120px;
+}
+
+.btn-warning
+{
+  width: 120px;
+}
